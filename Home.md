@@ -1,1 +1,2 @@
-hello
+[参数文献]
+https://cwiki.apache.org/confluence/display/Hive/GettingStarted
